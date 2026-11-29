@@ -1,6 +1,6 @@
 # Data-Engineering
-data engineering projects
-1.# Retail Banking Medallion Lakehouse Pipeline (PySpark & Delta Lake)
+
+# 1.Retail Banking Medallion Lakehouse Pipeline (PySpark & Delta Lake)
 
 End-to-end batch ETL pipeline implementing a **Bronze → Silver → Gold** lakehouse architecture for retail banking transaction data, complete with data quality quarantine routing, POPIA-aligned ID masking, Star Schema dimensional modeling, and automated `pytest` + GitHub Actions checks.
 
