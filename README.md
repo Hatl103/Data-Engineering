@@ -14,7 +14,7 @@ End-to-end batch ETL pipeline implementing a **Bronze → Silver → Gold** lake
 2. Install packages:
    ```bash
    pip install -r requirements.txt
-#2.Automated Data Quality & Governance Framework (Python, Pytest & CI/CD)
+# 2.Automated Data Quality & Governance Framework (Python, Pytest & CI/CD)
 
 A Test-Driven Development (TDD) data validation and governance engine that enforces schema contracts, checks non-null and domain rules, isolates bad records into a quarantine audit log, records run metrics, and runs automatically in GitHub Actions.
 
